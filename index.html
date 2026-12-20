@@ -58,7 +58,7 @@ header .meta{color:var(--mute);font-size:14.5px;margin-top:14px}
 
 /* line map: grey chat turning into ultramarine agent */
 .map{list-style:none;margin:clamp(48px,7vw,80px) 0 0;padding:28px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:relative;border-top:1px solid var(--line)}
-.map::before{content:"";position:absolute;left:0;right:10%;top:51px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--c23),var(--c24) 30%,var(--c25) 55%,var(--c26) 80%,var(--ultra))}
+.map::before{content:"";position:absolute;left:0;right:calc(20% - 14px);top:51px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--c23),var(--c24) 30%,var(--c25) 55%,var(--c26) 80%,var(--ultra))}
 .map li{position:relative;text-align:start;padding:0 12px 0 0;--sc:var(--c23)}
 .map li:nth-child(2){--sc:var(--c24)}.map li:nth-child(3){--sc:var(--c25)}.map li:nth-child(4){--sc:var(--c26)}.map li:nth-child(5){--sc:var(--ultra)}
 .map a{text-decoration:none;display:block;border-radius:8px;padding-bottom:6px}
@@ -83,7 +83,7 @@ header .meta{color:var(--mute);font-size:14.5px;margin-top:14px}
 /* nav */
 nav{border-block:1px solid var(--line);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);z-index:20}
 @media(min-width:900px){nav{position:sticky;top:0}}
-nav .scroll{display:flex;gap:2px;max-width:1120px;margin:0 auto;padding:6px max(6vw,20px)}
+nav .scroll{scrollbar-width:none;display:flex;gap:2px;max-width:1120px;margin:0 auto;padding:6px max(6vw,20px)}
 nav a{flex:none;text-decoration:none;font-size:14.5px;font-weight:500;padding:10px 12px;border-radius:8px;color:var(--mute);min-height:44px;display:flex;align-items:center}
 nav a:hover{color:var(--ink)}
 nav a.on{color:var(--ultra);font-weight:700}
